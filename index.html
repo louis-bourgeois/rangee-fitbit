@@ -20,21 +20,30 @@ Its Google connection lets the author see their own Fitbit data next to the day'
 <p>Last updated: 28 December 2026.</p>
 
 <h2>What is read</h2>
-<p>With the user's consent, and read-only, through the Google Health API: sleep, workouts, steps, heart rate
-through the day, resting heart rate and
-heart rate variability. Nothing is ever written to the Google account.</p>
+<p>With the user's consent, through the Google Health API: sleep, workouts (including their GPS location), steps, heart
+rate through the day, resting heart rate, heart rate variability and other body measurements, ECG and irregular rhythm
+notifications, nutrition, mindfulness, logged symptoms, the Google Health profile and settings, and the watch's battery
+and last sync. Only sleep, workouts, steps, heart data, the battery and the last sync are read automatically. The rest is
+read only when the user asks for it.</p>
+
+<h2>What is changed</h2>
+<p>Only when the user asks: entries for sleep, activity, body measurements, nutrition, mindfulness and symptoms can be
+added, the entries Rangée added can be edited or deleted, and the profile and settings can be updated.</p>
 
 <h2>What it is used for</h2>
-<p>Showing the user their nights, workouts and recovery, and filling in their sleep and sport habits automatically.
+<p>Showing the user their nights, workouts and recovery, and filling in their sleep and sport habits automatically,
+and carrying out the changes they ask for. Requests are carried out with an AI assistant the user chooses to use, which
+then sees the data needed for that request.
 The data is not used for advertising, sold, or used to train AI models.</p>
 
 <h2>Where it is kept, and for how long</h2>
-<p>On the user's own private server. The copy of the data read from Google is deleted after 120 days.</p>
+<p>On the user's own private server. The copy of the data read from Google, and the record of
+changes made to it, are deleted after 120 days.</p>
 
 <h2>What is shared</h2>
 <p>Bedtimes, wake-up times and workouts (type, time, duration, distance) are also copied to the user's habit tracker,
 on the same server. Two friends of the user can see it, and it keeps this history longer. Heart data is never copied
-there or shared with anyone.</p>
+there, and is not shared with anyone apart from the AI assistant described above.</p>
 
 <h2>Ending access</h2>
 <p>Access can be withdrawn at any time in the
